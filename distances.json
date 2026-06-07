@@ -1,0 +1,15 @@
+{
+    "origens": {
+        "Belo Horizonte": {
+            "São Paulo": 490,
+            "Rio de Janeiro": 340,
+            "Brasília": 620,
+            "Salvador": 960
+        },
+        "São Paulo": {
+            "Rio de Janeiro": 360,
+            "Brasília": 870,
+            "Salvador": 1450
+        }
+    }
+}
